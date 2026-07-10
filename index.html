@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phone Locater - GPS Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📍 Phone Locater</h1>
+        
+        <div class="info-section">
+            <h2>Your Location</h2>
+            <p id="status">Click "Start Tracking" to begin...</p>
+            
+            <div class="location-box">
+                <p><strong>Latitude:</strong> <span id="latitude">--</span></p>
+                <p><strong>Longitude:</strong> <span id="longitude">--</span></p>
+                <p><strong>Accuracy:</strong> <span id="accuracy">--</span> meters</p>
+                <p><strong>Last Updated:</strong> <span id="timestamp">--</span></p>
+            </div>
+        </div>
+
+        <div class="buttons">
+            <button id="startBtn" onclick="startTracking()">Start Tracking</button>
+            <button id="stopBtn" onclick="stopTracking()" disabled>Stop Tracking</button>
+            <button id="shareBtn" onclick="shareLocation()" disabled>Share Location</button>
+        </div>
+
+        <div id="map-container" style="display:none;">
+            <h2>Map View</h2>
+            <p>📌 Open in Google Maps: <a id="mapLink" href="#" target="_blank">Click here</a></p>
+        </div>
+
+        <div class="info-box">
+            <h3>Instructions:</h3>
+            <ol>
+                <li>Click "Start Tracking" to enable location sharing</li>
+                <li>Allow location access when your phone asks</li>
+                <li>Your location will update automatically</li>
+                <li>Click "Share Location" to get a map link</li>
+            </ol>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
